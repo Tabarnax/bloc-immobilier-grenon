@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Terrains résidentiels lotis prêts à construire à Saint-David-de-Falardeau disponibles pour constructeurs, promoteurs et particuliers." />
+    <title>Bloc immobilier Grenon inc. | Terrains résidentiels Saint-David-de-Falardeau</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css" />
+
+    <!-- Local Business / Real Estate Schema for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Bloc immobilier Grenon inc.",
+        "telephone": "+1-418-290-8697",
+        "email": "ventes@immobiliergrenon.com",
+        "areaServed": "Saint-David-de-Falardeau, Québec"
+      }
+    </script>
+  </head>
+
+  <body id="top">
+
+    <!-- ================= SITE HEADER ================= -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="#top" class="logo" aria-label="Accueil Bloc immobilier Grenon inc.">
+            <picture>
+              <source
+                media="(max-width: 600px)"
+                srcset="assets/icons/logo-bloc-immobilier-grenon-compact.png"
+              />
+              <img
+                src="assets/icons/logo-bloc-immobilier-grenon.png"
+                alt="Logo Bloc immobilier Grenon inc."
+                width="160"
+                height="40"
+              />
+            </picture>
+          </a>
+          <ul class="nav-list">
+            <li><a href="#terrains">Terrains disponibles</a></li>
+            <li><a href="#a-propos">Acquisition</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================= STICKY ACTION BAR ================= -->
+    <div class="header-actions" role="region" aria-label="Actions rapides">
+      <span>Des questions?</span>
+      <div class="action-buttons">
+        <a href="tel:+14182908697" class="header-phone">Appeler</a>
+        <a href="#contact" class="btn btn-primary">Rendez-vous</a>
+      </div>
+    </div>
+
+    <main>
+
+      <!-- ================= HERO SECTION ================= -->
+      <section id="hero" class="hero-section">
+        <video
+          id="hero-video"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="assets/images/hero-poster.jpg"
+        >
+          <source src="assets/videos/video-saint-david-de-falardeau.mp4" type="video/mp4" />
+        </video>
+
+        <div class="container hero-content">
+          <span class="hero-eyebrow">Vente de terrains résidentiels</span>
+          <h1>Terrains résidentiels à Saint-David-de-Falardeau</h1>
+          <p class="hero-subtitle">
+            Terrains lotis pour construction résidentielle parfaits pour maisons ou duplex. Terrains parfaits pour jeunes couples, familles ou retraités en quête d'espace ou de tranquillité : desservis par le transport scolaire, la collecte des matières résiduelles et le réseau d'aqueduc.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#terrains" class="btn btn-primary btn-lg">Voir les terrains disponibles</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TRUST / METRICS STRIP ================= -->
+      <section id="trust" class="trust-strip" aria-label="Points forts des terrains">
+        <div class="container trust-grid">
+          <div class="trust-item">
+            <strong>Zoné 100% résidentiel</strong>
+            <span>Prêt pour unifamilial &amp; multilogement</span>
+          </div>
+          <div class="trust-item">
+            <strong>Services &amp; septique</strong>
+            <span>Aqueduc municipal &amp; tests de percolation complétés</span>
+          </div>
+          <div class="trust-item">
+            <strong>Vente directe</strong>
+            <span>Sans agent ni commissions</span>
+          </div>
+          <div class="trust-item">
+            <strong>Titres vérifiés</strong>
+            <span>Plans d'arpentage &amp; études de sol au dossier</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= AVAILABLE PARCELS SHOWCASE ================= -->
+      <section id="terrains" class="section parcels-section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Terrains résidentiels disponibles</h2>
+            <p>Sélectionnez un terrain pour consulter les plans cadastraux ou demandez une visite sur place.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrer les terrains par zonage">
+            <button type="button" class="filter-btn active" data-filter="all">Tous terrains</button>
+            <button type="button" class="filter-btn" data-filter="unifamilial">Unifamilial</button>
+            <button type="button" class="filter-btn" data-filter="multilogement">Multilogement</button>
+          </div>
+
+          <div class="parcel-grid" id="parcel-grid">
+
+            <!-- PARCEL CARD 1 -->
+            <article class="parcel-card" data-category="unifamilial">
+              <div class="parcel-media">
+                <span class="badge badge-available">Disponible</span>
+                <img src="assets/images/parcels/embr-6-lac-clair-terrains-A1-A8-unifamiliale.png" alt="Image satelite de l'embr. 6 Lac Clair Lot A1 à A8" loading="lazy" />
+              </div>
+              <div class="parcel-body">
+                <div class="parcel-meta">
+                  <span class="parcel-zone">Zonage : Résidentiel</span>
+                  <span class="parcel-size">2 184,4 m<sup>2</sup> (23 512,69 p<sup>2</sup>)</span>
+                </div>
+                <h3>Unifamiliale — Embr. 6 Lac Clair — Lot A1 à A8</h3>
+                <p class="parcel-location">Ch #6 Lac Clair, Saint-David-de-Falardeau</p>
+                <ul class="parcel-specs">
+                  <li><strong>Services :</strong> Aqueduc municipal &amp; desservi par Hydro-Québec</li>
+                  <li><strong>Topographie :</strong> Terrain plat, sablonneux et boisé</li>
+                  <li><strong>Accès :</strong> 200 m de chemin de gravier à partir du boulevard</li>
+                </ul>
+                <div class="parcel-footer">
+                  <span class="parcel-price">Prix sur demande</span>
+                  <div class="parcel-actions">
+                    <button type="button" class="btn btn-secondary btn-sm" data-modal-target="lot-A1-A8">Plan cadastral &amp; Fiche</button>
+                    <a href="#contact" class="btn btn-primary btn-sm inquire-trigger" data-parcel-value="Embr. 6 Lac Clair - Lot A1 à A8">Réserver / S'informer</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- PARCEL CARD 2 -->
+            <article class="parcel-card" data-category="multilogement">
+              <div class="parcel-media">
+                <span class="badge badge-available">Disponible</span>
+                <img src="assets/images/parcels/embr-6-lac-clair-terrains-B1-B13-multilogement.png" alt="Image satelite de l'embr. 6 Lac Clair Lot B1 à B13" loading="lazy" />
+              </div>
+              <div class="parcel-body">
+                <div class="parcel-meta">
+                  <span class="parcel-zone">Zonage : Résidentiel</span>
+                  <span class="parcel-size">2 184,4 m<sup>2</sup> (23 512,69 p<sup>2</sup>)</span>
+                </div>
+                <h3>Multilogement — Embr. 6 Lac Clair — Lot B1 à B13</h3>
+                <p class="parcel-location">Ch #6 Lac Clair, Saint-David-de-Falardeau</p>
+                <ul class="parcel-specs">
+                  <li><strong>Services :</strong> Aqueduc municipal &amp; desservi par Hydro-Québec</li>
+                  <li><strong>Densité :</strong> Approuvé pour duplex à sixplex</li>
+                  <li><strong>Documents :</strong> Étude géotechnique et arpentage complétés</li>
+                </ul>
+                <div class="parcel-footer">
+                  <span class="parcel-price">Prix sur demande</span>
+                  <div class="parcel-actions">
+                    <button type="button" class="btn btn-secondary btn-sm" data-modal-target="lot-B1-B13">Plan cadastral &amp; Fiche</button>
+                    <a href="#contact" class="btn btn-primary btn-sm inquire-trigger" data-parcel-value="Embr. 6 Lac Clair - Lot B1 à B13">Réserver / S'informer</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ACQUISITION PROCESS ================= -->
+      <!-- ================= ACQUISITION PROCESS ================= -->
+      <section id="process" class="section process-section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Processus d'acquisition</h2>
+            <p>Un achat simple et transparent en trois étapes, directement avec le propriétaire.</p>
+          </div>
+
+          <ol class="process-steps">
+            <li class="step-card">
+              <span class="step-eyebrow">Étape 01</span>
+              <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <!-- Flat blueprint sheet on the left & bottom -->
+                <path d="M15 6H4.5A1.5 1.5 0 0 0 3 7.5v11A1.5 1.5 0 0 0 4.5 20H18" />
+                <!-- Rolled edge on the right curling up above & under -->
+                <path d="M15 20h2.5a2.5 2.5 0 0 0 2.5-2.5V5.5A2.5 2.5 0 0 0 17.5 3H15v14.5" />
+                <!-- Centered pinpoint on the open sheet (x: 3..15 -> center x: 9, y: 6..20 -> center y: 13) -->
+                <path d="M11.2 11.2c0 1.8-2.2 3.8-2.2 3.8s-2.2-2-2.2-3.8a2.2 2.2 0 0 1 4.4 0Z" />
+                <circle cx="9" cy="11.2" r="0.7" fill="currentColor" stroke="none" />
+              </svg>
+              <h3>Étude du terrain &amp; du zonage</h3>
+              <p>Consultez les plans d'arpentage, les règlements de zonage et les spécifications de raccordement directement sur notre site ou par dossier courriel.</p>
+            </li>
+
+            <li class="step-card">
+              <span class="step-eyebrow">Étape 02</span>
+              <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <!-- Sleek smartphone body -->
+                <rect x="4.5" y="2" width="11" height="20" rx="2.2" />
+                <!-- Top speaker bar & bottom home indicator -->
+                <line x1="8.5" y1="5" x2="11.5" y2="5" />
+                <line x1="8.75" y1="18.75" x2="11.25" y2="18.75" />
+                <!-- Direct call / signal arcs -->
+                <path d="M18.2 8.8a4.2 4.2 0 0 1 0 6.4" />
+                <path d="M20.6 6.4a7.6 7.6 0 0 1 0 11.2" />
+              </svg>
+              <h3>Rendez-vous téléphonique &amp; visite sur place</h3>
+              <p>Par courriel ou par téléphone, contactez-nous pour discuter des termes de vente directement avec le vendeur.</p>
+            </li>
+
+            <li class="step-card">
+              <span class="step-eyebrow">Étape 03</span>
+              <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <!-- Back stacked page (matched 2.5-unit top & right spacing) -->
+                <path d="M7.5 2H18A2 2 0 0 1 20 4V16" />
+                <!-- Main front document -->
+                <rect x="3.5" y="4.5" width="14" height="15.5" rx="2" />
+                <!-- Balanced document text lines -->
+                <line x1="7.5" y1="8.25" x2="13.5" y2="8.25" />
+                <line x1="6.5" y1="11.25" x2="14.5" y2="11.25" />
+                <line x1="6.5" y1="14.25" x2="10" y2="14.25" />
+                <!-- Distinct V-notch ribbon tails below the seal -->
+                <path d="M11.6 19.8V22.75L13.25 21.6L14.9 22.75V19.8" />
+                <!-- Notary seal circle -->
+                <circle cx="13.25" cy="17.75" r="2.6" fill="var(--color-offwhite)" />
+              </svg>
+              <h3>Titres clairs &amp; transaction</h3>
+              <p>Concluez l'achat en toute confiance grâce à des contrats transparents, des titres garantis et un acte notarié.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ================= DUE DILIGENCE FAQ ================= -->
+      <section id="faq" class="section faq-section">
+        <div class="container container-narrow">
+          <div class="section-header">
+            <h2>FAQ pour les acheteurs &amp; les entrepreneurs</h2>
+            <p>Réponses aux questions courantes sur le zonage, les services municipaux et l'achat.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Est-ce que les tests de sol et de percolation et l'arpentage sont complétés?</summary>
+              <div class="faq-answer">
+                <p>Oui. Tous les terrains affichés comprennent un certificat de localisation et une étude de percolation. Demandez à recevoir par courriel le dossier PDF de la parcelle que vous souhaitez acquérir!</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Est-ce que les services sont déjà présents sur les terrains?</summary>
+              <div class="faq-answer">
+                <p>Une ligne d'Hydro-Québec est déjà prête à desservir votre propriété et se situe en bordure du chemin. Le réseau d'aqueduc sera construit au printemps 2027 et sa construction sera garantie par le contrat de vente. Le raccordement au réseau d'égout municipal n'est pas possible dans ce secteur.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Offrez-vous des ententes personnalisées ou des rabais pour les entrepreneurs?</summary>
+              <div class="faq-answer">
+                <p>Nous travaillons directement avec les entrepreneurs pour des projets de construction. Appelez pour discuter d'opportunités d'affaires.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONVERSION & CONTACT HUB ================= -->
+      <section id="contact" class="section contact-section bg-dark">
+        <div class="container contact-grid">
+
+          <!-- Left Column: Direct Phone & Email -->
+          <div class="contact-info">
+            <h2>Parlez directement avec notre représentant</h2>
+            <p>
+              Vous avez des questions sur les marges de recul, les frais de raccordement aux services municipaux ou vous souhaitez planifier une visite du terrain? Contactez-nous directement par téléphone ou par courriel — sans intermédiaire.
+            </p>
+            <div class="direct-methods">
+              <div class="contact-method">
+                <span class="method-label">Appelez-nous directement (Lun–Dim, 8h00–18h00)</span>
+                <a href="tel:+14182908697" class="method-value phone-link">418 290-8697</a>
+              </div>
+
+              <div class="contact-method">
+                <span class="method-label">Prenez rendez-vous par courriel</span>
+                <div class="email-row">
+                  <a href="mailto:ventes@immobiliergrenon.com" class="method-value" id="company-email">ventes@immobiliergrenon.com</a>
+                  <button type="button" class="btn btn-outline btn-xs" id="copy-email-btn">Copier</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Lead Capture Form -->
+          <div class="contact-form-wrapper">
+            <form id="inquiry-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+              <input type="hidden" name="access_key" value="b05bdbda-4c39-4453-a766-1b52edca2259" />
+              <input type="hidden" name="subject" value="Nouvelle demande — Bloc immobilier Grenon" />
+              <input type="hidden" name="from_name" value="Site Web Immobilier Grenon" />
+              <h3>Demandez des détails sur les terrains ou une visite sur place</h3>
+
+              <div class="hp-field" aria-hidden="true">
+                <label for="website-url">Ne pas remplir ce champ</label>
+                <input type="text" id="website-url" name="website_url" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-group">
+                <label for="full-name">Nom complet *</label>
+                <input type="text" id="full-name" name="Nom complet" required placeholder="Jean Tremblay" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Courriel *</label>
+                  <input type="email" id="email" name="Courriel" required placeholder="nom@compagnie.com" />
+                </div>
+                
+                <div class="form-group">
+                  <label for="phone">Numéro de téléphone *</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="Téléphone"
+                    required
+                    inputmode="numeric"
+                    maxlength="12"
+                    placeholder="999 555-1111"
+                    />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="parcel-select">Terrain souhaité</label>
+                <select id="parcel-select" name="Terrain souhaité">
+                  <option value="Demande générale">Demande générale / Tous les terrains</option>
+                  <option value="Embr. 6 Lac Clair - Lot A1 à A8">Unifamiliale — Embr. 6 Lac Clair — Lot A1 à A8</option>
+                  <option value="Embr. 6 Lac Clair - Lot B1 à B13">Multilogement — Embr. 6 Lac Clair — Lot B1 à B13</option>
+                </select>
+              </div>
+
+              <fieldset class="form-group">
+                <legend>Je suis un :</legend>
+                <div class="radio-group">
+                  <label><input type="radio" name="Type d'acheteur" value="Particulier" checked /> Particulier</label>
+                  <label><input type="radio" name="Type d'acheteur" value="Entrepreneur" /> Entrepreneur</label>
+                </div>
+              </fieldset>
+
+              <div class="form-group">
+                <label for="message">Questions ou échéancier</label>
+                <textarea id="message" name="Questions ou échéancier" rows="3" placeholder="Quels sont vos besoins spécifiques, parlez-nous de votre projet..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Envoyer la demande</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div id="form-confirmation" class="form-confirmation" hidden aria-live="polite">
+              <div class="confirmation-badge" aria-hidden="true">&#10003;</div>
+              <h3>Demande envoyée avec succès</h3>
+              <p>
+                Merci pour votre message. Nous avons bien reçu votre demande et nous vous contacterons rapidement pour discuter de votre projet.
+              </p>
+              <button type="button" class="btn btn-secondary" id="reset-form-btn">Envoyer une autre demande</button>
+            </div>
+          </div>
+      </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year">2026</span> Bloc immobilier Grenon inc. Tous droits réservés.</p>
+        <nav aria-label="Navigation pied de page">
+          <a href="privacy-policy.html">Politique de confidentialité</a>
+          <a href="#top">Retour en haut &uarr;</a>
+        </nav>
+      </div>
+    </footer>
+
+<!-- ================= IMAGE LIGHTBOX MODAL ================= -->
+<dialog id="image-lightbox" class="image-lightbox" aria-label="Aperçu agrandi de l'image">
+  <div class="lightbox-inner">
+    <button type="button" class="lightbox-close" aria-label="Fermer l'image">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+</dialog>
+
+    <!-- ================= PARCEL DETAIL MODAL ================= -->
+    <dialog id="parcel-modal" class="parcel-modal" aria-labelledby="modal-title">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Fermer la fenêtre">&times;</button>
+        <div id="modal-body">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Scripts -->
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
